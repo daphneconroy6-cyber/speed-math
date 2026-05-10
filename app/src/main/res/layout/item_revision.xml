@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvRevTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Title"
+        tools:text="Addition Trick: Make 10 / 100" />
+
+    <TextView
+        android:id="@+id/tvRevBody"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textAppearance="@style/TextAppearance.Body"
+        tools:text="Look for pairs that sum to 10 or 100..." />
+
+    <TextView
+        android:id="@+id/tvRevExample"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_card_elev"
+        android:fontFamily="monospace"
+        android:padding="12dp"
+        android:textAppearance="@style/TextAppearance.Body"
+        android:textColor="@color/primary_cyan_light"
+        tools:text="Example: 28 + 72 + 16 = 100 + 16 = 116" />
+
+</LinearLayout>

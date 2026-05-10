@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_practice"
+        android:icon="@drawable/ic_practice"
+        android:title="@string/tab_practice" />
+    <item
+        android:id="@+id/nav_revision"
+        android:icon="@drawable/ic_revision"
+        android:title="@string/tab_revision" />
+    <item
+        android:id="@+id/nav_quiz"
+        android:icon="@drawable/ic_quiz"
+        android:title="@string/tab_quiz" />
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/tab_dashboard" />
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@drawable/ic_account"
+        android:title="@string/tab_account" />
+</menu>
